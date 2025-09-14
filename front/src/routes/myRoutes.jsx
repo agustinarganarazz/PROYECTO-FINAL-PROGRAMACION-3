@@ -1,0 +1,7 @@
+export const main='/main'
+export const login='/'
+export const mainCrudProductos= '/crudProductos'
+export const mainCrudCategoria = '/crudCategoria'
+export const mainCrudUsuarios ='crudUsuarios'
+export const registrar='/registrar'
+export const error404= '*'
